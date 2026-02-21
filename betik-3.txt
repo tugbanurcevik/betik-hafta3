@@ -1,0 +1,116 @@
+f = open("turkmenistan.txt")
+print(f.read())
+****
+hurkila
+aziz 
+ırmak
+//////////
+f = open("turkmenistan.txt", 'r', encoding='utf-8')
+print(f.read())
+
+with open("turkmenistan.txt", "w") as f:
+  f.write("nasiba")
+///////////////////
+
+f = open("turkmenistan.txt", 'r', encoding='utf-8')
+print(f.read())
+
+with open("turkmenistan.txt", "w") as f:
+  f.write("nasiba")
+
+try:
+    f = open("turkmen.txt", "x")
+except:
+  print('böyle bir dosya var')
+
+///////////////////////
+ isimler=['eren','nasiba','guncha','gülsenem','ırmak']
+  with open("turkmenistan.txt", "w",encoding='utf-8') as f:
+    for isim in isimler:
+       f.write(isim +"\n")
+       print(isim)
+///////////////////////
+  szl={
+    'isim':'ali',
+    'yas':20,
+   'cinsiyet':'erkek',
+   'd_yeri':'samsun'
+  }
+  for i in szl.values():
+    print(i)
+///////////////////////////
+ print(szl['isim'])   **sadece istediğim şeyi getiriyor.
+////////////
+ogrenciler=[{
+    'isim':'ali',
+    'yas':20,
+   'cinsiyet':'erkek',
+   'd_yeri':'bursa'
+  },
+{
+    'isim':'aslı',
+    'yas':19,
+   'cinsiyet':'kız',
+   'd_yeri':'samsun'
+  },
+{
+    'isim':'ayse',
+    'yas':21,
+   'cinsiyet':'kız',
+   'd_yeri':'izmir'
+  },{
+    'isim':'ömer',
+    'yas':22,
+   'cinsiyet':'erkek',
+   'd_yeri':'tekirdağ'
+  }]
+///////////
+from abc import *
+for i in ogrenciler:
+    if i['yas']>=20 and i['cinsiyet']=='kadın':
+        print(i)
+
+
+    print(i)
+    print(i['yas'])
+    #szl['yas']
+
+///////////////////
+from abc import *
+for i in ogrenciler:
+    if i['cinsiyet']=='kız' and i['yas']<20 :
+        print(i)
+////////////////
+from abc import *
+s=''
+for i in ogrenciler:
+    if i['cinsiyet']=='kız' and i['yas']<20 :
+      s=i
+
+print(s)
+print(type(s))
+s=str(s)
+print(type(s))
+
+with open("turkmenistan.txt", "w",encoding='utf-8') as f:
+    f.write(s)
+///////////////////https://freedict.org/freedict-database.json
+from trc import *
+sayac=0
+for bilgi in bilgiler:
+    sayac+=1
+    print(bilgi)
+    print(sayac)
+
+/////////////////
+from trc import *
+sayac=0
+for bilgi in bilgiler:
+    sayac+=1
+    try:
+        print(bilgi['status'])
+       
+    except:
+        pass
+ print(sayac)
+///////////////
